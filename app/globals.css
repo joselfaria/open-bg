@@ -1,0 +1,20 @@
+/* Só o que não dá para fazer com utility. As regras do color picker estão
+   aqui porque sem elas o Chrome devolve borda e padding ao swatch. */
+
+@import "tailwindcss";
+
+body {
+  background-color: #0f172a;
+  background-image:
+    radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.15) 0, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(168, 85, 247, 0.15) 0, transparent 50%);
+  background-attachment: fixed;
+}
+
+input[type="color"]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+input[type="color"]::-webkit-color-swatch {
+  border: none;
+}
